@@ -1,0 +1,4 @@
+*.vcd
+*_sim
+obj_dir/
+*.o
